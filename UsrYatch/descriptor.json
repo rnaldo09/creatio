@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "8c10560a-05a4-4d81-ad32-551617c858ca",
+    "Name": "UsrYatch",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrYatch.csproj",
+    "DependsOn": []
+  }
+}
